@@ -20,4 +20,6 @@ Mỗi người tự cập nhật task của mình. Trạng thái: Chưa bắt đ
 | T15 | Cả nhóm | Chưa bắt đầu | - | - | Sau khi xong tất cả |
 | T16 | Cả nhóm | Chưa bắt đầu | - | - | Làm song song |
 
+Tài liệu tổng quan và sơ đồ Mermaid phục vụ xây dựng mô hình báo cáo: `docs/10-mo-hinh-va-tong-quan-du-an.md`.
+
 Checkpoint 1: sau T5. Checkpoint 2: sau T8 và T11. Ngày cụ thể: điền khi biết hạn của thầy.
